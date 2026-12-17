@@ -85,10 +85,10 @@ packages:
     dependency: transitive
     description:
       name: dart_jsonwebtoken
-      sha256: ad84e60181696513d04d5f2078e0bbc20365b911f46f647797317414bdc88fbe
+      sha256: "10e8d97e1b15f386b41f42743d39eb4773bcf6a32086b9971a685932495af4c2"
       url: "https://pub.dev"
     source: hosted
-    version: "3.4.1"
+    version: "3.4.2"
   fake_async:
     dependency: transitive
     description:
@@ -391,10 +391,10 @@ packages:
     dependency: transitive
     description:
       name: tom_core_storage
-      sha256: "41d8d66f364820ad1b69d9cfb4380b73728f88ea45d0a0c6789b2411dbaa6fa3"
+      sha256: aa80a4ee1bee54d7bc25042b3796be83078cdffb4587b05b5672c8da0915d1f9
       url: "https://pub.dev"
     source: hosted
-    version: "0.1.7"
+    version: "0.1.8"
   tom_crypto:
     dependency: transitive
     description:
@@ -415,10 +415,10 @@ packages:
     dependency: transitive
     description:
       name: tom_git
-      sha256: "7757686c959592c4a36fa4b722edfa59c8ccaac64a9e295c6e711e3999c84362"
+      sha256: "3b297d9282d858b54d3a0fe126ac480ab263dda76eddf4c9a55ed34ff22a6413"
       url: "https://pub.dev"
     source: hosted
-    version: "0.2.0"
+    version: "0.3.0"
   tom_github_api:
     dependency: transitive
     description:
