@@ -423,10 +423,10 @@ packages:
     dependency: transitive
     description:
       name: tom_github_api
-      sha256: dcf902665fc91404ba9a0fa9a737c6d8eb9474265a53fe63f0f1149064f388ec
+      sha256: "95550eaf3475a46c7291b084f3d3467e94154e118fe91c2ff7b586bcef192d6b"
       url: "https://pub.dev"
     source: hosted
-    version: "1.6.1"
+    version: "1.7.0"
   typed_data:
     dependency: transitive
     description:
