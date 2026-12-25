@@ -53,3 +53,6 @@ example/android/app/_debug-full-r8-config.txt
 # that an app-level one under example/*/Runner.xcodeproj stays committable.
 /darwin/biometric_storage/Package.resolved
 
+
+# Test run records (testkit, buildkit): never tracked.
+testlog/
