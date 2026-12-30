@@ -223,6 +223,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "6.1.0"
+  listen:
+    dependency: transitive
+    description:
+      name: listen
+      sha256: "47501a08016a43fcad79252439d723f50f14f88fa7bfd8a177e0a417e5c9e1f2"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.0.1"
   logging:
     dependency: "direct main"
     description:
@@ -368,18 +376,18 @@ packages:
     dependency: transitive
     description:
       name: test_api
-      sha256: "2a122cbe059f8b610d3a5415f42e255b6c17b1f21eee1d960f31080237fb4f11"
+      sha256: "0a10344e901e5b2e63819567951cb6a06673ed6b84f40462188ff5a0c41f371f"
       url: "https://pub.dev"
     source: hosted
-    version: "0.7.12"
+    version: "0.7.14"
   tom_basics:
     dependency: transitive
     description:
       name: tom_basics
-      sha256: "8a8e0fd5510bb8059023809cf62f1f4ae359a8fc070b81e00a7b0d20280b1db9"
+      sha256: "912ef13b83593de3306f4697a1bd5a2809454b03ce3b07d16d00b1660330f4d2"
       url: "https://pub.dev"
     source: hosted
-    version: "3.7.0"
+    version: "3.8.0"
   tom_biometric_storage:
     dependency: "direct main"
     description:
@@ -399,10 +407,10 @@ packages:
     dependency: transitive
     description:
       name: tom_crypto
-      sha256: e19995a2877a6134bd1dd8d298359c9f6d1fbf8fe25eb06820f411d18f805cda
+      sha256: "573d33ac14d388d8debe8a026a0beeb8cdcfc0c4c7ee138915f17f450e7e07b9"
       url: "https://pub.dev"
     source: hosted
-    version: "1.13.0"
+    version: "1.19.0"
   tom_file_system:
     dependency: transitive
     description:
@@ -423,10 +431,10 @@ packages:
     dependency: transitive
     description:
       name: tom_github_api
-      sha256: "95550eaf3475a46c7291b084f3d3467e94154e118fe91c2ff7b586bcef192d6b"
+      sha256: "40d62eed8b63f9c66fcab5a6df549b3c9f00fc451265c4f4ba5b1c048721992e"
       url: "https://pub.dev"
     source: hosted
-    version: "1.7.0"
+    version: "1.8.0"
   typed_data:
     dependency: transitive
     description:
@@ -455,10 +463,10 @@ packages:
     dependency: transitive
     description:
       name: vector_math
-      sha256: f36f9f3be64c6198714492bb455c11056e33e2f85d9a0b676a48301e44fdcf47
+      sha256: fa49e1674cb84acb900141714e6c6e1f9ae099827c24d141430ff6819db4e1bc
       url: "https://pub.dev"
     source: hosted
-    version: "2.4.2"
+    version: "2.4.4"
   vm_service:
     dependency: transitive
     description:
