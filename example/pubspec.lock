@@ -384,10 +384,10 @@ packages:
     dependency: transitive
     description:
       name: tom_basics
-      sha256: "912ef13b83593de3306f4697a1bd5a2809454b03ce3b07d16d00b1660330f4d2"
+      sha256: baa1e85fda92503c48b01cc7e916ca138b5840c69acab211df4e328168b9480d
       url: "https://pub.dev"
     source: hosted
-    version: "3.8.0"
+    version: "3.8.1"
   tom_biometric_storage:
     dependency: "direct main"
     description:
