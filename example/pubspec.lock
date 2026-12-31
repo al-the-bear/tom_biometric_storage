@@ -13,10 +13,10 @@ packages:
     dependency: transitive
     description:
       name: asn1lib
-      sha256: ee77cac69a65f809e24c902f68c0e7c733312d301b367cc698cc3aed8b6c884a
+      sha256: dd7b9aaf939deb353ca545f8439627a11f0cd6954844c35e705e29e36a36f666
       url: "https://pub.dev"
     source: hosted
-    version: "1.6.9"
+    version: "1.6.11"
   async:
     dependency: transitive
     description:
@@ -407,10 +407,10 @@ packages:
     dependency: transitive
     description:
       name: tom_crypto
-      sha256: "573d33ac14d388d8debe8a026a0beeb8cdcfc0c4c7ee138915f17f450e7e07b9"
+      sha256: "83e07846f9e3f1e57f27a341ffd9ae334a420585bcff1e46b5d8920a1370b2b7"
       url: "https://pub.dev"
     source: hosted
-    version: "1.19.0"
+    version: "1.20.0"
   tom_file_system:
     dependency: transitive
     description:
